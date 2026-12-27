@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="title desc">
+<title id="title">The kitchen door</title>
+<desc id="desc">Reem locks the door from one side. The next chapter starts with Sahar on the other side.</desc>
+<defs>
+<linearGradient id="b" x2="1" y2="1"><stop stop-color="#372922"/><stop offset="1" stop-color="#1d1715"/></linearGradient>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#efbd76"/></marker>
+</defs>
+<rect width="960" height="360" rx="16" fill="url(#b)"/>
+<g fill="none" stroke="#efbd76" stroke-width="3">
+<path d="M44 60H916V300H44Z" stroke-width="2" opacity=".4"/>
+<path d="M478 60V130M478 230V300" stroke-width="14"/>
+<path d="M478 130V230" stroke-width="7"/>
+<path d="M478 130A100 100 0 0 0 378 230H478" stroke-dasharray="6 5" opacity=".5"/>
+<path d="M350 180H116" marker-end="url(#arr)"/>
+<path d="M536 166Q550 180 536 194M551 154Q577 180 551 206M566 142Q604 180 566 218"/>
+<circle cx="350" cy="180" r="8" fill="#efbd76"/><circle cx="609" cy="180" r="8" fill="#efbd76"/>
+</g>
+<g fill="#fff4dd" font-family="Georgia,serif" font-size="42"><text x="84" y="126">Reem</text><text x="655" y="126">Sahar</text></g>
+<g fill="#efbd76" font-family="Arial,sans-serif" font-size="28"><text x="84" y="263">Lock and leave</text><text x="558" y="263">Find a way out</text></g>
+<text x="480" y="338" text-anchor="middle" fill="#efbd76" font-family="monospace" font-size="18" letter-spacing="3">CHAPTER CHANGE  /  THE KITCHEN</text>
+</svg>
